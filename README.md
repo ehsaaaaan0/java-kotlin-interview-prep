@@ -19,3 +19,12 @@ Java and Kotlin interview practice
 - Write it without looking at a previous solution first, then compare and note what changed.
 - Note the time and space complexity for each rewrite.
 - Push each day's rewrite as its own commit.
+
+## Lessons
+
+- Read failing tests out loud before changing code.
+- Name the bug before writing the fix.
+- State the time and space complexity, and why it matters.
+
+
+
